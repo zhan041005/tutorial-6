@@ -1,0 +1,42 @@
+2025-11-06 16:34:54,DEBUG,imported transaction Pack and Save | 188.0 | Sun Jun 03 00:00:00 CST 2018
+2025-11-06 16:34:54,DEBUG,imported transaction Harvey Norman | 20.0 | Tue Jun 12 00:00:00 CST 2018
+2025-11-06 16:34:54,DEBUG,imported transaction BP | 90.0 | Fri Jun 15 00:00:00 CST 2018
+2025-11-06 16:34:54,DEBUG,imported transaction Pack and Save | 230.0 | Tue May 01 00:00:00 CST 2018
+2025-11-06 16:34:54,DEBUG,imported transaction Briscoes | 10.0 | Thu May 03 00:00:00 CST 2018
+2025-11-06 16:34:54,DEBUG,imported transaction Warehouse | 20.0 | Fri May 04 00:00:00 CST 2018
+2025-11-06 16:34:54,DEBUG,imported transaction Pack and Save | 240.0 | Sun May 06 00:00:00 CST 2018
+2025-11-06 16:34:54,DEBUG,imported transaction Wet Pets | 42.0 | Sun May 13 00:00:00 CST 2018
+2025-11-06 16:34:54,ERROR,cannot parse date from string - please check whether syntax is correct: Animates,4,13/5/2018
+java.text.ParseException: Unparseable date: "13/5/2018"
+	at java.base/java.text.DateFormat.parse(DateFormat.java:403)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.readData(MergeTransactions.java:73)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.main(MergeTransactions.java:37)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-06 16:34:54,WARN,file transactions4.csv does not exist - skip
+2025-11-06 16:37:43,DEBUG,imported transaction Pack and Save | 188.0 | Sun Jun 03 00:00:00 CST 2018
+2025-11-06 16:37:43,DEBUG,imported transaction Harvey Norman | 20.0 | Tue Jun 12 00:00:00 CST 2018
+2025-11-06 16:37:43,DEBUG,imported transaction BP | 90.0 | Fri Jun 15 00:00:00 CST 2018
+2025-11-06 16:37:43,DEBUG,imported transaction Pack and Save | 230.0 | Tue May 01 00:00:00 CST 2018
+2025-11-06 16:37:43,DEBUG,imported transaction Briscoes | 10.0 | Thu May 03 00:00:00 CST 2018
+2025-11-06 16:37:43,DEBUG,imported transaction Warehouse | 20.0 | Fri May 04 00:00:00 CST 2018
+2025-11-06 16:37:43,DEBUG,imported transaction Pack and Save | 240.0 | Sun May 06 00:00:00 CST 2018
+2025-11-06 16:37:43,DEBUG,imported transaction Wet Pets | 42.0 | Sun May 13 00:00:00 CST 2018
+2025-11-06 16:37:43,ERROR,cannot parse date from string - please check whether syntax is correct: Animates,4,13/5/2018
+java.text.ParseException: Unparseable date: "13/5/2018"
+	at java.base/java.text.DateFormat.parse(DateFormat.java:403)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.readData(MergeTransactions.java:73)
+	at nz.ac.vuw.swen301.tuts.log4j.MergeTransactions.main(MergeTransactions.java:37)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-06 16:37:43,WARN,file transactions4.csv does not exist - skip
